@@ -1,0 +1,15 @@
+{% extends "master.html" %}
+{% block title %}Delete Student{% endblock title %}
+
+{% block content %}
+<div class="container mt-5">
+  <h2>Delete student</h2>
+  <p>Are you sure you want to delete <strong>{{ student.student_name }}</strong>?</p>
+
+  <form method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a href="{% url 'homepage' %}" class="btn btn-secondary">Cancel</a>
+  </form>
+</div>
+{% endblock content %}

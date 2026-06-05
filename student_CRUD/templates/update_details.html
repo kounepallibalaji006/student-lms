@@ -1,0 +1,14 @@
+{% extends "master.html" %}
+{% block title %}Update Student{% endblock title %}
+
+{% block content %}
+<h1 class="text-center mt-3 mb-3">Update Student</h1>
+
+<div class="container">
+  <form action="" method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-primary">Update Student</button>
+  </form>
+</div>
+{% endblock content %}
